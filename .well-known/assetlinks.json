@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rar.rizq",
+      "sha256_cert_fingerprints": [
+        "8A:46:0D:D2:AB:8D:6A:D4:45:50:25:48:5E:56:05:75:C3:D1:5D:75:EA:B9:0B:E9:56:96:FB:CB:1B:A4:3C:DC",
+        "94:36:74:73:0D:E8:3D:0A:F4:99:AA:78:18:A3:B4:49:F0:FC:C2:81:97:AF:27:0B:26:C3:59:FC:16:43:64:10"
+      ]
+    }
+  }
+]
